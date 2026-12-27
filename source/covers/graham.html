@@ -1,0 +1,18 @@
+<!DOCTYPE html><meta charset="utf-8"><style>body{margin:0}svg{display:block}</style><svg id="s"></svg>
+<script>
+/* Cover for Graham's number: every line between the corners of a hypercube, in the app's felt-tip colours. */
+const icon=location.hash==='#icon',W=icon?512:1200,H=icon?512:900,s=document.getElementById('s');
+s.setAttribute('width',W);s.setAttribute('height',H);
+let o=`<rect width="100%" height="100%" fill="#dfbd90"/>`;
+const dots=[],line=(a,b,c,w)=>`<line x1="${a[0]}" y1="${a[1]}" x2="${b[0]}" y2="${b[1]}" stroke="${c}" stroke-width="${w}" stroke-linecap="round"/>`;
+if(icon){const P=[[110,110],[402,110],[402,402],[110,402]];
+  for(let i=0;i<4;i++)for(let j=i+1;j<4;j++)o+=line(P[i],P[j],'#e0121f',30);
+  o+=P.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="46" fill="#4a270d"/>`).join('')}
+else{let r=64;const rnd=()=>(r=r*16807%2147483647)/2147483647;
+  const B=[[225,-30],[62,-190],[135,86],[-104,62]];
+  for(let i=0;i<16;i++)dots.push(B.reduce((p,b,k)=>{const q=i>>k&1?1:-1;return[p[0]+b[0]*q,p[1]+b[1]*q]},[600,450]));
+  const E=[];for(let i=0;i<16;i++)for(let j=i+1;j<16;j++)E.push([i,j,rnd()<.5?'#e0121f':'#0086d6',[1,2,4,8].includes(i^j)]);
+  E.sort((a,b)=>a[3]-b[3]);
+  o+=E.map(e=>line(dots[e[0]],dots[e[1]],e[2],e[3]?9:3)).join('')+dots.map(p=>`<circle cx="${p[0]}" cy="${p[1]}" r="17" fill="#4a270d"/>`).join('')}
+s.innerHTML=o;
+</script>
