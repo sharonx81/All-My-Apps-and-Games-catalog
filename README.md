@@ -1,0 +1,1 @@
+# All-My-Apps-and-Games-catalog
