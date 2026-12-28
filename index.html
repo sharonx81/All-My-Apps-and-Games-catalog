@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<title>האפליקציות והמשחקים שלי</title>
+<meta name="claude:search" content="A Hebrew one-page catalog of apps and games by one maker. Each app is a full-colour tile with a cover picture, its logo, its name, one line about it and a link to the app or its repository. Looks like a wall of bright posters. Also known as a portfolio or app gallery.">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="האפליקציות והמשחקים שבניתי עם Claude, במקום אחד.">
+<meta name="theme-color" content="#ffd21f">
+<meta name="version" content="1.0">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main id="wall">
+<header>
+<h1>האפליקציות והמשחקים שלי</h1>
+<p>מה שבניתי עם Claude, במקום אחד. לוחצים על תמונה ונכנסים.</p>
+</header>
+</main>
+<footer>
+<span>גרסה 1.0</span>
+<a href="https://github.com/sharonx81/all-my-apps-and-games-catalog#changelog">יומן שינויים</a>
+</footer>
+<script src="apps.js"></script>
+<script>
+{
+  const el = (tag, cls, text) => {
+    const e = document.createElement(tag);
+    if (cls) e.className = cls;
+    if (text) e.textContent = text;
+    return e;
+  };
+  for (const a of APPS) {
+    const tile = el(a.link ? 'a' : 'article', 'tile ' + (a.size || ''));
+    if (a.link) tile.href = a.link;
+    tile.style.setProperty('--tile', a.bg);
+    tile.style.setProperty('--ink', a.ink);
+
+    const cover = el('div', 'cover');
+    if (a.img) {
+      const img = el('img');
+      img.src = a.img;
+      img.alt = '';
+      cover.append(img);
+    } else cover.append(el('span', 'empty', 'כאן תופיע תמונה'));
+    if (a.note) cover.append(el('b', 'note', a.note));
+
+    let icon;
+    if (a.icon) {
+      icon = el('img', 'icon');
+      icon.src = a.icon;
+      icon.alt = '';
+    } else icon = el('span', 'icon empty', 'לוגו');
+
+    const words = el('div', 'words');
+    const name = el('h2', '', a.name);
+    name.dir = 'auto';
+    words.append(name, el('p', '', a.text));
+    if (a.link) words.append(el('span', 'go', a.go));
+
+    const caption = el('div', 'caption');
+    caption.append(icon, words);
+    tile.append(cover, caption);
+    document.getElementById('wall').append(tile);
+  }
+}
+</script>
+</body>
+</html>
