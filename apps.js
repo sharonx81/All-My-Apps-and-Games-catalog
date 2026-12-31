@@ -1,6 +1,7 @@
 // The catalog. To add an app, copy an entry and put its pictures in img/.
 // img: a 4:3 cover. icon: a square logo. Leave either out to get a marked placeholder.
-// link: the live app when there is one, otherwise the repository. Leave out when there is no public page.
+// link: an address that opens the app itself, never its repository. Leave out when there is no public page.
+//   GitHub Pages addresses are case-sensitive. Apps without a page of their own are kept in apps/.
 // size: "big" or "half" on wide screens, otherwise a third of the row.
 const APPS = [
   {
@@ -14,14 +15,14 @@ const APPS = [
     name: 'לטייל בראשון מערב',
     text: 'טיול בתלת־ממד בנאות שקמה, מהאוויר או ברחוב, בתור חתול, כלב, עורב, רחפן ועוד.',
     img: 'img/walk.jpg', icon: 'img/walk-icon.jpg',
-    link: 'https://github.com/sharonx81/walk-west-rishon', go: 'לעמוד בגיטהאב',
+    link: 'apps/walk-west-rishon/', go: 'לאפליקציה',
     bg: '#0a5fd0', ink: '#ffffff', size: 'half',
   },
   {
     name: 'מספר גראהם',
     text: 'צובעים קווים בקובייה רב־ממדית ובונים, חץ אחר חץ, את אחד המספרים העצומים במתמטיקה.',
     img: 'img/graham.jpg', icon: 'img/graham-icon.jpg',
-    note: 'עוד אין עמוד ציבורי',
+    link: 'https://claude.ai/artifact/EPizXTJVCPy1YW9T2kDFfr', go: 'לאפליקציה',
     bg: '#f3dfc0', ink: '#1d1611', size: 'half',
   },
   {
@@ -35,20 +36,27 @@ const APPS = [
     name: 'Royal Roulette',
     text: 'שולחן רולטה עם גלגל מסתובב, צ׳יפים וכסף משחק.',
     img: 'img/roulette.jpg', icon: 'img/roulette-icon.jpg',
-    link: 'https://github.com/sharonx81/Casino-Royale', go: 'לעמוד בגיטהאב',
+    link: 'apps/royal-roulette/', go: 'למשחק',
     bg: '#07361b', ink: '#f5efd9',
   },
   {
     name: 'Semaphore Parking',
     text: 'האפליקציה עוד לא יצאה.',
-    link: 'https://github.com/sharonx81/Semaphore-parking', go: 'לעמוד בגיטהאב', note: 'בקרוב',
+    note: 'בקרוב',
     bg: '#2b2b33', ink: '#ffffff',
+  },
+  {
+    name: 'מחשבון נגדים',
+    text: 'מצבעים להתנגדות ובחזרה, קודי SMD, הספק, קבלים וסלילים.',
+    img: 'img/calc.jpg', icon: 'img/calc-icon.jpg',
+    link: 'https://sharonx81.github.io/Resistor-calculator/', go: 'למחשבון',
+    bg: '#0f6474', ink: '#ffffff', size: 'half',
   },
   {
     name: 'Color Toggle',
     text: 'כפתור אחד שמחליף את המסך בין ירוק לאדום. ניסוי בבניית אפליקציית אנדרואיד.',
     img: 'img/toggle.jpg', icon: 'img/toggle-icon.jpg',
-    link: 'https://github.com/sharonx81/Simple-LED-test', go: 'לעמוד בגיטהאב',
-    bg: '#ffffff', ink: '#1a1a1a', size: 'strip',
+    link: 'apps/color-toggle/', go: 'לאפליקציה',
+    bg: '#ffffff', ink: '#1a1a1a', size: 'half',
   },
 ];

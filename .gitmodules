@@ -1,0 +1,3 @@
+[submodule "apps/walk-west-rishon"]
+	path = apps/walk-west-rishon
+	url = https://github.com/sharonx81/walk-west-rishon.git
