@@ -1,13 +1,15 @@
 # All My Apps and Games
 
-**Current version / גרסה נוכחית: 1.0**
+**Current version / גרסה נוכחית: 1.1**
+
+**[Open the page / לפתיחת הדף](https://sharonx81.github.io/All-My-Apps-and-Games-catalog/)**
 
 [English](#english) · [עברית](#hebrew) · [Changelog / יומן שינויים](#changelog)
 
 <a id="english"></a>
 ## English
 
-A one-page catalog, in Hebrew, of the apps and games I built with Claude. Each one has a cover picture, a logo, a name and a link to the app, or to its repository when there is no live page.
+A one-page catalog, in Hebrew, of the apps and games I built with Claude. Each one has a cover picture, a logo, a name and a link that opens the app itself. An app with no public page has no link.
 
 Open `index.html` in a browser. There is no build step.
 
@@ -15,6 +17,7 @@ Open `index.html` in a browser. There is no build step.
 |---|---|
 | `apps.js` | The list of apps. **To add or change an app, edit only this file** and put its pictures in `img/` |
 | `index.html`, `style.css` | The page |
+| `apps/` | Apps with no page of their own. `walk-west-rishon` is a Git submodule, fixed to one version: after a new version there, run `git submodule update --remote` and commit |
 | `img/` | Covers and logos |
 | `source/covers/` | Scripts that make the pictures in `img/` |
 | `fonts/` | Rubik, under the [SIL Open Font License](fonts/OFL.txt) |
@@ -26,11 +29,13 @@ Open `index.html` in a browser. There is no build step.
 
 ## עברית
 
-דף אחד שמרכז את האפליקציות והמשחקים שבניתי עם Claude. לכל אחד יש תמונה, לוגו, שם וקישור לאפליקציה, או לריפוזיטורי שלה כשאין עמוד חי.
+דף אחד שמרכז את האפליקציות והמשחקים שבניתי עם Claude. לכל אחד יש תמונה, לוגו, שם וקישור שפותח את האפליקציה עצמה. לאפליקציה בלי עמוד ציבורי אין קישור.
 
 פותחים את `index.html` בדפדפן. אין צורך בבנייה.
 
 כדי להוסיף או לשנות אפליקציה עורכים רק את `apps.js`, ושמים את התמונות שלה בתיקייה `img`.
+
+בתיקייה `apps` נמצאות אפליקציות שאין להן עמוד משלהן. `walk-west-rishon` שם מצביעה על גרסה אחת של הריפוזיטורי שלה, ואחרי גרסה חדשה מריצים `git submodule update --remote` ושומרים.
 
 **גרסאות:** כל שינוי שנמסר מעלה את המספר הקטן (1.1, ‏1.2). מספר ראשי חדש (2.0) מגיע רק כשבעלי הפרויקט מבקשים.
 
@@ -38,6 +43,17 @@ Open `index.html` in a browser. There is no build step.
 
 <a id="changelog"></a>
 ## Changelog · יומן שינויים
+
+### 1.1 · 2026-12-31
+
+- Added the resistor calculator.
+  <br>נוסף מחשבון נגדים.
+- Walk West Rishon, Graham's number, Royal Roulette and Color Toggle now open the app itself, not GitHub.
+  <br>לטייל בראשון מערב, מספר גראהם, Royal Roulette ו־Color Toggle פותחים עכשיו את האפליקציה עצמה, ולא את גיטהאב.
+- Semaphore Parking has no link until it is released.
+  <br>ל־Semaphore Parking אין קישור עד שהיא תצא.
+- Added a preview picture for shared links, such as in WhatsApp.
+  <br>נוספה תמונת תצוגה לקישור כשמשתפים אותו, למשל בוואטסאפ.
 
 ### 1.0 · 2026-12-27
 
