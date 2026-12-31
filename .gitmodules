@@ -1,3 +1,6 @@
 [submodule "apps/walk-west-rishon"]
 	path = apps/walk-west-rishon
 	url = https://github.com/sharonx81/walk-west-rishon.git
+[submodule "apps/Flappy-Roadster"]
+	path = apps/Flappy-Roadster
+	url = https://github.com/sharonx81/Flappy-Roadster.git
