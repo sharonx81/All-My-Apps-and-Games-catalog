@@ -4,3 +4,6 @@
 [submodule "apps/Flappy-Roadster"]
 	path = apps/Flappy-Roadster
 	url = https://github.com/sharonx81/Flappy-Roadster.git
+[submodule "apps/quark-to-multiverse"]
+	path = apps/quark-to-multiverse
+	url = https://github.com/sharonx81/quark-to-multiverse.git

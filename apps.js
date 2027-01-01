@@ -26,11 +26,18 @@ const APPS = [
     bg: '#f3dfc0', ink: '#1d1611', size: 'half',
   },
   {
+    name: 'מהקווארק למולטיברס',
+    text: 'סליידר אחד עושה זום מקווארק בודד, דרך תא, עיר וכדור הארץ, עד כל היקום הנראה.',
+    img: 'img/quark.jpg', icon: 'img/quark-icon.jpg',
+    link: 'apps/quark-to-multiverse/', go: 'לאפליקציה',
+    bg: '#2a1a3a', ink: '#ffffff', size: 'half',
+  },
+  {
     name: 'קובייה הונגרית',
     text: 'מערבבים, פותרים נגד השעון, ומקבלים רמז או פתרון מודרך כשנתקעים.',
     img: 'img/cube.jpg', icon: 'img/cube-icon.jpg',
     link: 'https://claude.ai/artifact/YWVm2BySqrDZSHY1LM5qvm', go: 'למשחק',
-    bg: '#b3123c', ink: '#ffffff',
+    bg: '#b3123c', ink: '#ffffff', size: 'half',
   },
   {
     name: 'Royal Roulette',
@@ -57,13 +64,13 @@ const APPS = [
     name: 'Semaphore Parking',
     text: 'האפליקציה עוד לא יצאה.',
     note: 'בקרוב',
-    bg: '#2b2b33', ink: '#ffffff',
+    bg: '#2b2b33', ink: '#ffffff', size: 'half',
   },
   {
     name: 'Color Toggle',
     text: 'כפתור אחד שמחליף את המסך בין ירוק לאדום. ניסוי בבניית אפליקציית אנדרואיד.',
     img: 'img/toggle.jpg', icon: 'img/toggle-icon.jpg',
     link: 'apps/color-toggle/', go: 'לאפליקציה',
-    bg: '#ffffff', ink: '#1a1a1a',
+    bg: '#ffffff', ink: '#1a1a1a', size: 'half',
   },
 ];

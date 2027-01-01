@@ -1,6 +1,6 @@
 # All My Apps and Games
 
-**Current version / גרסה נוכחית: 1.2**
+**Current version / גרסה נוכחית: 1.3**
 
 **[Open the page / לפתיחת הדף](https://sharonx81.github.io/All-My-Apps-and-Games-catalog/)**
 
@@ -17,7 +17,7 @@ Open `index.html` in a browser. There is no build step.
 |---|---|
 | `apps.js` | The list of apps. **To add or change an app, edit only this file** and put its pictures in `img/` |
 | `index.html`, `style.css` | The page |
-| `apps/` | Apps with no page of their own. `walk-west-rishon` and `Flappy-Roadster` are Git submodules, each fixed to one version: after a new version of either, run `git submodule update --remote` and commit |
+| `apps/` | Apps with no page of their own. `walk-west-rishon`, `Flappy-Roadster` and `quark-to-multiverse` are Git submodules, each fixed to one version: after a new version of any of them, run `git submodule update --remote` and commit |
 | `img/` | Covers and logos |
 | `source/covers/` | Scripts that make the pictures in `img/` |
 | `fonts/` | Rubik, under the [SIL Open Font License](fonts/OFL.txt) |
@@ -35,7 +35,7 @@ Open `index.html` in a browser. There is no build step.
 
 כדי להוסיף או לשנות אפליקציה עורכים רק את `apps.js`, ושמים את התמונות שלה בתיקייה `img`.
 
-בתיקייה `apps` נמצאות אפליקציות שאין להן עמוד משלהן. `walk-west-rishon` ו־`Flappy-Roadster` שם מצביעות כל אחת על גרסה אחת של הריפוזיטורי שלה, ואחרי גרסה חדשה מריצים `git submodule update --remote` ושומרים.
+בתיקייה `apps` נמצאות אפליקציות שאין להן עמוד משלהן. `walk-west-rishon`, ‏`Flappy-Roadster` ו־`quark-to-multiverse` שם מצביעות כל אחת על גרסה אחת של הריפוזיטורי שלה, ואחרי גרסה חדשה מריצים `git submodule update --remote` ושומרים.
 
 **גרסאות:** כל שינוי שנמסר מעלה את המספר הקטן (1.1, ‏1.2). מספר ראשי חדש (2.0) מגיע רק כשבעלי הפרויקט מבקשים.
 
@@ -43,6 +43,11 @@ Open `index.html` in a browser. There is no build step.
 
 <a id="changelog"></a>
 ## Changelog · יומן שינויים
+
+### 1.3 · 2027-01-01
+
+- Added From Quark to Multiverse.
+  <br>נוספה האפליקציה מהקווארק למולטיברס.
 
 ### 1.2 · 2026-12-31
 
